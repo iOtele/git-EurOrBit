@@ -1,0 +1,117 @@
+body {
+  background-image: url("../images/bkg.png"),
+    linear-gradient(to right, #032080, #0085c7, #032080);
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto,
+    "Montserrat", "Helvetica Neue", Arial, "Noto Sans", sans-serif,
+    "Apple Color Emoji", "Segoe UI Emoji", "Segoe UI Symbol", "Noto Color Emoji";
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  color: #ffffff;
+}
+.hero {
+  background: url("../images/banner.jpg") no-repeat center top / contain;
+  width: 100%;
+
+  height: 250px;
+}
+.section {
+  display: flex;
+  height: 100svh;
+  flex-direction: column;
+  text-align: center;
+}
+.section h1 {
+  font-size: 3rem;
+  color: #ffff00;
+  text-shadow: black 2px 5px 8px;
+  margin: 2rem 0 0 0;
+}
+.section h2 {
+  font-size: 2rem;
+  text-shadow: black 2px 5px 8px;
+  margin: 1.5rem 0 0 0;
+}
+.section p {
+  font-size: 1rem;
+  font-family: SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono",
+    "Courier New", monospace;
+  color: rgb(219, 219, 243);
+  text-shadow: black 1px 1px 2px;
+  margin: 1.8rem 0 0 0;
+}
+.loading-message {
+  color: #cbd6e9;
+  font-weight: bold;
+  font-size: 2em;
+  text-align: center;
+}
+.section p a {
+  text-decoration: none;
+}
+.section p span {
+  color: rgb(237, 235, 235);
+  border: rgb(237, 235, 235) 1px solid;
+  padding: 0.1rem 0.4rem;
+  border-radius: 0.5rem;
+  font-size: 0.9rem;
+  font-weight: thin;
+  text-shadow: none;
+}
+form .city-select {
+  margin: 2.9rem 0 2rem 0;
+  padding: 0.2rem;
+  font-size: 1rem;
+  border-radius: 0.3rem;
+  border: none;
+  box-shadow: black 1px 1px 5px;
+}
+.footer {
+  margin-top: auto;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+}
+footer .copyright-text {
+  margin-top: auto;
+  padding: 1rem 0;
+  font-size: 0.9rem;
+  color: rgb(191, 196, 214);
+  text-shadow: rgb(22, 92, 204) 2px 2px 5px;
+}
+#apiResult {
+  display: flex;
+  justify-content: center;
+  padding: 0 3rem;
+  gap: 1rem;
+  margin-bottom: 2rem;
+}
+.weather-card {
+  background: rgba(0, 88, 255, 0.15);
+  border-radius: 1rem;
+  box-shadow: 0 2px 12px rgba(0, 0, 0, 0.15);
+  padding: 1.5rem 2rem;
+  margin: 2rem auto;
+  max-width: 300px;
+  color: #fff;
+  font-size: 1.1em;
+  text-align: center;
+}
+.weather-card .weather-date {
+  font-weight: bold;
+  font-size: 1em;
+  margin-bottom: 0.5em;
+}
+.weather-card .weather-type {
+  font-size: 1.1em;
+  margin-bottom: 0.5em;
+}
+.weather-card .weather-temp {
+  color: #ffff00;
+  font-size: 1.1em;
+  margin-bottom: 0.5em;
+}
+.weather-card .weather-wind {
+  color: #00c3ff;
+  font-size: 1.1em;
+}
